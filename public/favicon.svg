@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="46" fill="none" viewBox="0 0 48 46">
+    <defs>
+        <mask id="a" maskUnits="userSpaceOnUse">
+            <path fill="#fff" d="
+        M22.054 44.938
+        c.664.845 2.021.375 2.021-.698
+        V33.937
+        a2.26 2.26 0 0 1 2.262-2.262
+        H37.713
+        c.92 0 1.456-1.04.92-1.788
+        L31.153 19.416
+        c-1.07-1.497 0-3.578 1.842-3.578
+        H46.763
+        c.92 0 1.456-1.04.92-1.788
+        L37.987.474
+        C37.773.177 37.431 0 37.067 0
+        H8.173
+        c-.92 0-1.456 1.04-.92 1.788
+        l7.48 10.471
+        c1.07 1.498 0 3.579-1.842 3.579
+        H1.514
+        c-.943 0-1.473 1.088-.89 1.83
+        L22.053 44.94z
+      "/>
+        </mask>
+
+        <filter id="glow1" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+            <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+            <feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+            <feGaussianBlur stdDeviation="7.659" result="effect1"/>
+        </filter>
+        <filter id="glow2" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+            <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+            <feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+            <feGaussianBlur stdDeviation="4.596" result="effect1"/>
+        </filter>
+    </defs>
+
+    <!-- Всё содержимое зеркально отражено по горизонтали -->
+    <g transform="scale(-1,1) translate(-48,0)">
+
+        <!-- Основная форма молнии -->
+        <path fill="#aa3bff" d="
+        M22.054 44.938
+        c.664.845 2.021.375 2.021-.698
+        V33.937
+        a2.26 2.26 0 0 1 2.262-2.262
+        H37.713
+        c.92 0 1.456-1.04.92-1.788
+        L31.153 19.416
+        c-1.07-1.497 0-3.578 1.842-3.578
+        H46.763
+        c.92 0 1.456-1.04.92-1.788
+        L37.987.474
+        C37.773.177 37.431 0 37.067 0
+        H8.173
+        c-.92 0-1.456 1.04-.92 1.788
+        l7.48 10.471
+        c1.07 1.498 0 3.579-1.842 3.579
+        H1.514
+        c-.943 0-1.473 1.088-.89 1.83
+        L22.053 44.94z
+      "/>
+
+        <!-- Внутренние блики (объём) -->
+        <g mask="url(#a)">
+
+            <!-- Верхний левый блик -->
+            <g filter="url(#glow1)">
+                <ellipse cx="12" cy="6" rx="14" ry="5.5" fill="#f5edff"
+                         transform="rotate(0 12 6)"/>
+            </g>
+
+            <!-- Центральный левый блик -->
+            <g filter="url(#glow1)">
+                <ellipse cx="6" cy="18" rx="10" ry="29" fill="#f5edff"
+                         transform="rotate(2 6 18)"/>
+            </g>
+
+            <!-- Левый тёмный объём -->
+            <g filter="url(#glow2)">
+                <ellipse cx="4" cy="23" rx="5.5" ry="30.5" fill="#aa3bff"
+                         transform="rotate(1 4 23)"/>
+            </g>
+
+            <!-- Правый тёмный объём -->
+            <g filter="url(#glow2)">
+                <ellipse cx="44" cy="6" rx="4.4" ry="29" fill="#aa3bff"
+                         transform="rotate(38 44 6)"/>
+            </g>
+
+            <!-- Нижний правый тёмный -->
+            <g filter="url(#glow2)">
+                <ellipse cx="38" cy="30" rx="6" ry="15.3" fill="#aa3bff"
+                         transform="rotate(38 38 30)"/>
+            </g>
+
+            <!-- Правый верхний блик -->
+            <g filter="url(#glow1)">
+                <ellipse cx="36" cy="8" rx="14" ry="22" fill="#f5edff"
+                         transform="rotate(-3 36 8)"/>
+            </g>
+
+            <!-- Нижний блик (кончик) -->
+            <g filter="url(#glow2)">
+                <ellipse cx="22" cy="40" rx="3.5" ry="21.5" fill="#aa3bff"
+                         transform="rotate(-89 22 40)"/>
+            </g>
+
+        </g>
+    </g>
+</svg>

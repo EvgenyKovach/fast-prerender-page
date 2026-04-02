@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "lending": "file:.."
+  }
+}

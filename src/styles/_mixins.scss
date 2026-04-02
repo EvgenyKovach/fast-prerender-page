@@ -1,0 +1,28 @@
+@mixin mobile {
+  @media (max-width: 767px) {
+    @content;
+  }
+}
+
+@mixin tablet {
+  @media (max-width: 1024px) {
+    @content;
+  }
+}
+
+@mixin desktop-sm {
+  @media (max-width: 1440px) {
+    @content;
+  }
+}
+
+@mixin container {
+  width: min(100%, 1220px);
+  margin: 0 auto;
+  box-sizing: border-box;
+
+  @include tablet {
+    width: 100%;
+    padding-inline: 20px;
+  }
+}
